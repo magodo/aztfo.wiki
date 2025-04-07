@@ -63640,6 +63640,12 @@
       {
         "kind": "GET",
         "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2021-10-01",
         "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
         "is_lro": false
       },
@@ -63659,12 +63665,6 @@
         "kind": "POST",
         "version": "2021-10-01",
         "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.SUBSCRIPTION/ENABLE",
-        "is_lro": false
-      },
-      {
-        "kind": "GET",
-        "version": "2021-10-01",
-        "path": "/providers/Microsoft.Subscription/aliases",
         "is_lro": false
       },
       {
@@ -63716,6 +63716,12 @@
     ],
     "delete": [
       {
+        "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES",
+        "is_lro": false
+      },
+      {
         "kind": "DELETE",
         "version": "2021-10-01",
         "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
@@ -63737,12 +63743,6 @@
         "kind": "POST",
         "version": "2021-10-01",
         "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.SUBSCRIPTION/CANCEL",
-        "is_lro": false
-      },
-      {
-        "kind": "GET",
-        "version": "2021-10-01",
-        "path": "/providers/Microsoft.Subscription/aliases",
         "is_lro": false
       }
     ]
