@@ -8211,49 +8211,363 @@
     "id": {
       "name": "azurerm_backup_container_storage_account",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_policy_file_share",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_policy_file_share",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_policy_vm",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_policy_vm",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_policy_vm_workload",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2024-10-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPOLICIES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_protected_file_share",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "POST",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/INQUIRE",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPROTECTABLEITEMS",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPROTECTEDITEMS",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "POST",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/INQUIRE",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPROTECTABLEITEMS",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPROTECTEDITEMS",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_backup_protected_vm",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -9126,6 +9440,12 @@
         "version": "2020-09-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/ENDPOINTS/{}/CUSTOMDOMAINS/{}/ENABLECUSTOMHTTPS",
         "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
       }
     ],
     "read": [
@@ -9133,6 +9453,12 @@
         "kind": "GET",
         "version": "2020-09-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/ENDPOINTS/{}/CUSTOMDOMAINS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
         "is_lro": false
       }
     ],
@@ -9154,6 +9480,12 @@
         "version": "2020-09-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/ENDPOINTS/{}/CUSTOMDOMAINS/{}/ENABLECUSTOMHTTPS",
         "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
       }
     ],
     "delete": [
@@ -9347,13 +9679,65 @@
     "id": {
       "name": "azurerm_cdn_frontdoor_firewall_policy",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_cdn_frontdoor_firewall_policy",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2024-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -9694,6 +10078,12 @@
         "version": "2021-06-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/SECRETS/{}",
         "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
       }
     ],
     "read": [
@@ -9701,6 +10091,12 @@
         "kind": "GET",
         "version": "2021-06-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/SECRETS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
         "is_lro": false
       }
     ],
@@ -9723,6 +10119,12 @@
         "kind": "GET",
         "version": "2021-06-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.CDN/PROFILES/{}/SECRETS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
         "is_lro": false
       }
     ]
@@ -14493,7 +14895,23 @@
     "id": {
       "name": "azurerm_data_factory_linked_service_key_vault",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -17646,6 +18064,12 @@
         "version": "2022-03-02",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.COMPUTE/DISKENCRYPTIONSETS/{}",
         "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
       }
     ],
     "read": [
@@ -17668,6 +18092,12 @@
         "version": "2022-03-02",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.COMPUTE/DISKENCRYPTIONSETS/{}",
         "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
       }
     ],
     "delete": [
@@ -21063,25 +21493,243 @@
     "id": {
       "name": "azurerm_frontdoor",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": true
+      },
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_frontdoor_custom_https_configuration",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/DISABLEHTTPS",
+        "is_lro": true
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/ENABLEHTTPS",
+        "is_lro": true
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/DISABLEHTTPS",
+        "is_lro": true
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/ENABLEHTTPS",
+        "is_lro": true
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/DISABLEHTTPS",
+        "is_lro": true
+      },
+      {
+        "kind": "POST",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/FRONTENDENDPOINTS/{}/ENABLEHTTPS",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_frontdoor_firewall_policy",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2020-04-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORWEBAPPLICATIONFIREWALLPOLICIES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_frontdoor_rules_engine",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": true
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": true
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2020-05-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.NETWORK/FRONTDOORS/{}/RULESENGINES/{}",
+        "is_lro": true
+      }
+    ]
   },
   {
     "id": {
@@ -23567,6 +24215,12 @@
     "create": [
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2023-05-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.STORAGECACHE/CACHES/{}",
         "is_lro": false
@@ -23587,6 +24241,12 @@
       }
     ],
     "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
       {
         "kind": "GET",
         "version": "2023-05-01",
@@ -24707,19 +25367,145 @@
     "id": {
       "name": "azurerm_key_vault",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.KEYVAULT/LOCATIONS/{}/DELETEDVAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": true
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PATCH",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.KEYVAULT/LOCATIONS/{}/DELETEDVAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.KEYVAULT/LOCATIONS/{}/DELETEDVAULTS/{}/PURGE",
+        "is_lro": true
+      },
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_access_policy",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}/ACCESSPOLICIES/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}/ACCESSPOLICIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}/ACCESSPOLICIES/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -24731,43 +25517,147 @@
     "id": {
       "name": "azurerm_key_vault_certificate",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificate",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificate_contacts",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificate_data",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificate_issuer",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificate_issuer",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_certificates",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -24779,13 +25669,53 @@
     "id": {
       "name": "azurerm_key_vault_key",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_key",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -24931,31 +25861,143 @@
     "id": {
       "name": "azurerm_key_vault_managed_storage_account",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_managed_storage_account_sas_token_definition",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_secret",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_secret",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
       "name": "azurerm_key_vault_secrets",
       "is_data_source": true
-    }
+    },
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -25743,6 +26785,12 @@
     "create": [
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2024-04-13",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KUSTO/CLUSTERS/{}",
         "is_lro": false
@@ -25763,6 +26811,12 @@
       }
     ],
     "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
       {
         "kind": "GET",
         "version": "2024-04-13",
@@ -44185,6 +45239,18 @@
       },
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPCONFIG/VAULTCONFIG",
+        "is_lro": false
+      },
+      {
+        "kind": "PATCH",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPCONFIG/VAULTCONFIG",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2024-04-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/REPLICATIONVAULTSETTINGS/{}",
         "is_lro": false
@@ -44201,6 +45267,12 @@
         "kind": "GET",
         "version": "2024-01-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPCONFIG/VAULTCONFIG",
         "is_lro": false
       },
       {
@@ -44231,6 +45303,18 @@
       },
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPCONFIG/VAULTCONFIG",
+        "is_lro": false
+      },
+      {
+        "kind": "PATCH",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPCONFIG/VAULTCONFIG",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2024-04-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/REPLICATIONVAULTSETTINGS/{}",
         "is_lro": false
@@ -44241,6 +45325,18 @@
         "kind": "DELETE",
         "version": "2024-01-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPFABRICS/{}/PROTECTIONCONTAINERS/{}/PROTECTEDITEMS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPPROTECTEDITEMS",
         "is_lro": false
       }
     ]
@@ -44263,7 +45359,43 @@
     "id": {
       "name": "azurerm_recovery_services_vault_resource_guard_association",
       "is_data_source": false
-    }
+    },
+    "create": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPRESOURCEGUARDPROXIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPRESOURCEGUARDPROXIES/{}",
+        "is_lro": false
+      }
+    ],
+    "read": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPRESOURCEGUARDPROXIES/{}",
+        "is_lro": false
+      }
+    ],
+    "delete": [
+      {
+        "kind": "DELETE",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPRESOURCEGUARDPROXIES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.RECOVERYSERVICES/VAULTS/{}/BACKUPRESOURCEGUARDPROXIES/{}/UNLOCKDELETE",
+        "is_lro": false
+      }
+    ]
   },
   {
     "id": {
@@ -52259,6 +53391,12 @@
     "create": [
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2023-05-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.STORAGE/STORAGEACCOUNTS/{}",
         "is_lro": false
@@ -52291,6 +53429,12 @@
       }
     ],
     "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
       {
         "kind": "GET",
         "version": "2023-05-01",
@@ -52365,6 +53509,12 @@
     "create": [
       {
         "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2023-05-01",
         "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.STORAGE/STORAGEACCOUNTS/{}",
         "is_lro": false
@@ -52385,6 +53535,12 @@
       }
     ],
     "update": [
+      {
+        "kind": "GET",
+        "version": "2023-02-01",
+        "path": "/SUBSCRIPTIONS/{}/RESOURCEGROUPS/{}/PROVIDERS/MICROSOFT.KEYVAULT/VAULTS/{}",
+        "is_lro": false
+      },
       {
         "kind": "GET",
         "version": "2023-05-01",
@@ -55587,8 +56743,32 @@
     "create": [
       {
         "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "PUT",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": true
+      },
+      {
+        "kind": "GET",
         "version": "2022-12-01",
         "path": "/SUBSCRIPTIONS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2021-10-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.SUBSCRIPTION/ENABLE",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/providers/Microsoft.Subscription/aliases",
         "is_lro": false
       },
       {
@@ -55601,12 +56781,30 @@
     "read": [
       {
         "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
         "version": "2022-12-01",
         "path": "/SUBSCRIPTIONS/{}",
         "is_lro": false
       }
     ],
     "update": [
+      {
+        "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2021-10-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.SUBSCRIPTION/RENAME",
+        "is_lro": false
+      },
       {
         "kind": "PUT",
         "version": "2023-07-01",
@@ -55622,9 +56820,33 @@
     ],
     "delete": [
       {
+        "kind": "DELETE",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/PROVIDERS/MICROSOFT.SUBSCRIPTION/ALIASES/{}",
+        "is_lro": false
+      },
+      {
         "kind": "GET",
         "version": "2022-12-01",
         "path": "/SUBSCRIPTIONS/{}",
+        "is_lro": false
+      },
+      {
+        "kind": "POST",
+        "version": "2021-10-01",
+        "path": "/SUBSCRIPTIONS/{}/PROVIDERS/MICROSOFT.SUBSCRIPTION/CANCEL",
+        "is_lro": false
+      },
+      {
+        "kind": "GET",
+        "version": "2021-10-01",
+        "path": "/providers/Microsoft.Subscription/aliases",
         "is_lro": false
       }
     ]
