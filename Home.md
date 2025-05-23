@@ -37,3 +37,4 @@ Following are the output generated from [`aztfo`](https://github.com/magodo/aztf
 - [v4.27.0.json](reports/v4.27.0.json)
 - [v4.28.0.json](reports/v4.28.0.json)
 - [v4.29.0.json](reports/v4.29.0.json)
+- [v4.30.0.json](reports/v4.30.0.json)
