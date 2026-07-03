@@ -79,3 +79,4 @@ Following are the output generated from [`aztfo`](https://github.com/magodo/aztf
 - [v4.74.0.json](reports/v4.74.0.json)
 - [v4.75.0.json](reports/v4.75.0.json)
 - [v4.79.0.json](reports/v4.79.0.json)
+- [v4.80.0.json](reports/v4.80.0.json)
